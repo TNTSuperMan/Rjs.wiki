@@ -8,4 +8,4 @@ API少なすぎぃ
 - [createVElement](velement)
 - [createVText](vtext)
 - [createProxy](proxy)
-- [fook](fook)
+- [hook](hook)
